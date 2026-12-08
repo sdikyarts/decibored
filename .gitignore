@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets
+ml/data/
+ml/models/
+*.mp3
+*.wav
+*.flac
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# JavaScript - for later
+node_modules/
+.next/
+
+# Operating system
+.DS_Store
+Thumbs.db
